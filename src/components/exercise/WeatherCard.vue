@@ -10,7 +10,7 @@ const emit = defineEmits(['select-card', 'click-detail'])
 
 const configStore = useConfigStore()
 
-// [핵심 미션] 스토어의 상태값이 'fahrenheit'일 때만 화씨 공식 적용 연산
+// 스토어의 상태값이 'fahrenheit'일 때만 화씨 공식 적용 연산
 const displayTemp = computed(() => {
   const rawTemp = props.cityItem.temp // 기본 원본 데이터는 섭씨 숫자
   if (configStore.unit === 'fahrenheit') {

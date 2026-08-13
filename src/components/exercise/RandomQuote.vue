@@ -2,7 +2,7 @@
 import { ref, onMounted } from 'vue'
 import axios from 'axios'
 
-// 날씨와 무관한 외부 API 연동 예시 — dummyjson.com의 랜덤 명언 API
+// dummyjson.com의 랜덤 명언 API
 const quote = ref('')
 const author = ref('')
 const isLoading = ref(false)
