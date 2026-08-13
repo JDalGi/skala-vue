@@ -12,83 +12,76 @@
 `PracticeApp.vue`가 아래 내용들을 순서대로 이어 붙여 렌더링합니다. 날씨 앱이라는 하나의
 소재를 계속 재사용하면서, 다루는 개념만 점점 넓어지는 흐름입니다.
 
-### 1단계 — Vue 기초 문법 (`basic/`, 섹션 1~5)
+### 1단계 — Vue 기초 문법 (`basic/`)
 
-템플릿 문법과 디렉티브를 하나씩 실습합니다.
+템플릿 문법과 디렉티브를 하나씩 실습하였습니다.
 
-| 섹션 | 주제               | 다루는 내용                                                                                                                                            |
-| ---- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1    | 학습환경 구성      | `SampleOne`/`SampleTwo` — 프로젝트 셋업 확인, 문자열 보간                                                                                              |
-| 2    | Vue Directive      | `v-html`(과 XSS 위험성), `v-text`, `v-bind`(및 축약형 `:`), `:class`/`:style` 바인딩, `v-if`/`v-show`, `v-for`, `v-pre`, `v-cloak`, `v-once`, `v-memo` |
-| 3    | Vue Event Handling | `v-on`(`@`) 인라인/메서드 핸들러, 이벤트 객체 접근, 이벤트 수식어(`.stop`, `.prevent`, `.once` 등)                                                     |
-| 4    | Vue Form Handling  | `v-model` 기본 바인딩, 폼 전체 양방향 바인딩, 수식어(`.lazy`, `.number`, `.trim`)                                                                      |
-| 5    | Vue Style Handling | `<style scoped>`로 컴포넌트 단위 스타일 격리                                                                                                           |
+| 주제               | 다루는 내용                                                                                                                                            |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 학습환경 구성      | `SampleOne`/`SampleTwo` — 프로젝트 셋업 확인, 문자열 보간                                                                                              |
+| Vue Directive      | `v-html`(과 XSS 위험성), `v-text`, `v-bind`(및 축약형 `:`), `:class`/`:style` 바인딩, `v-if`/`v-show`, `v-for`, `v-pre`, `v-cloak`, `v-once`, `v-memo` |
+| Vue Event Handling | `v-on`(`@`) 인라인/메서드 핸들러, 이벤트 객체 접근, 이벤트 수식어(`.stop`, `.prevent`, `.once` 등)                                                     |
+| Vue Form Handling  | `v-model` 기본 바인딩, 폼 전체 양방향 바인딩, 수식어(`.lazy`, `.number`, `.trim`)                                                                      |
+| Vue Style Handling | `<style scoped>`로 컴포넌트 단위 스타일 격리                                                                                                           |
 
-### 2단계 — Composition API (`composition/`, 섹션 6~7)
+### 2단계 — Composition API (`composition/`)
 
 반응형 시스템의 동작 원리를 다양한 각도로 확인합니다.
 
-| 섹션 | 주제                | 다루는 내용                                                                                                                                   |
-| ---- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| 6    | Reactive State      | `ref`(원시값)와 `reactive`(객체)의 차이                                                                                                       |
-| 7    | Computed & Watchers | `computed`(캐싱된 파생 값), `watch`(단일/복수 소스, `deep` 옵션, `reactive` 객체·배열 감시, `ref` 배열 감시), `watchEffect`(의존성 자동 추적) |
+| 주제                | 다루는 내용                                                                                                                                   |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Reactive State      | `ref`(원시값)와 `reactive`(객체)의 차이                                                                                                       |
+| Computed & Watchers | `computed`(캐싱된 파생 값), `watch`(단일/복수 소스, `deep` 옵션, `reactive` 객체·배열 감시, `ref` 배열 감시), `watchEffect`(의존성 자동 추적) |
 
-### 3단계 — 컴포넌트 아키텍처 (`component/`, 섹션 8~10)
+### 3단계 — 컴포넌트 아키텍처 (`component/`)
 
 컴포넌트를 쪼개고 다시 조합하는 방법을 다룹니다.
 
-| 섹션 | 주제                | 다루는 내용                                                                             |
-| ---- | ------------------- | --------------------------------------------------------------------------------------- |
-| 8    | Component Lifecycle | 부모가 `v-if`로 자식을 붙였다 뗐다 하며 마운트/언마운트 훅 시점 관찰                    |
-| 9    | Props & Emits       | 부모→자식 단방향 데이터 전달(`props`)과 자식→부모 이벤트 통신(`defineEmits`)            |
-| 10   | Component Slot      | 기본 슬롯, 이름 있는 슬롯(`v-slot:name`), 스코프 슬롯(자식 데이터를 부모 템플릿에 노출) |
+| 주제                | 다루는 내용                                                                             |
+| ------------------- | --------------------------------------------------------------------------------------- |
+| Component Lifecycle | 부모가 `v-if`로 자식을 붙였다 뗐다 하며 마운트/언마운트 훅 시점 관찰                    |
+| Props & Emits       | 부모→자식 단방향 데이터 전달(`props`)과 자식→부모 이벤트 통신(`defineEmits`)            |
+| Component Slot      | 기본 슬롯, 이름 있는 슬롯(`v-slot:name`), 스코프 슬롯(자식 데이터를 부모 템플릿에 노출) |
 
-### 4단계 — 라이브러리 & 실무 도구 (`library/`, 섹션 11~14)
+### 4단계 — 라이브러리 & 실무 도구 (`library/`)
 
 Vue 생태계의 실무 라이브러리와 최신 JS 문법을 연결합니다.
 
-| 섹션 | 주제              | 다루는 내용                                                                         |
-| ---- | ----------------- | ----------------------------------------------------------------------------------- |
-| 11   | Store             | Pinia(`useCounterStore`)로 컴포넌트 밖 전역 상태 다루기                             |
-| 12   | Axios             | `axios.get`으로 실제 날씨 API 호출(`AxiosWeather`), REST API CRUD 실습(`AxiosJson`) |
-| 13   | Element Plus      | 외부 UI 라이브러리 컴포넌트(`el-*`) 사용법                                          |
-| 14   | Modern JavaScript | ES6+ 문법(구조분해, 스프레드/불변성, `async/await` 체이닝)을 활용한 미니 과제 3종   |
-
-> 과제3의 컴포넌트 분리는 8~10번, 과제5의 Pinia는 11번, 과제6의 Axios는 12번에서 익힌 개념을 Exercise에 적용하였습니다.
+| 주제              | 다루는 내용                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------- |
+| Store             | Pinia(`useCounterStore`)로 컴포넌트 밖 전역 상태 다루기                             |
+| Axios             | `axios.get`으로 실제 날씨 API 호출(`AxiosWeather`), REST API CRUD 실습(`AxiosJson`) |
+| Element Plus      | 외부 UI 라이브러리 컴포넌트(`el-*`) 사용법                                          |
+| Modern JavaScript | ES6+ 문법(구조분해, 스프레드/불변성, `async/await` 체이닝)을 활용한 미니 과제 3종   |
 
 ### 베이스 템플릿 대비 커스터마이징
 
-기본 템플릿([bottletiger/skala-vue](https://github.com/bottletiger/skala-vue/tree/main/src/components/practices))과
-diff한 결과, `basic/` 아래 거의 모든 예제에서 **① 원본 예제 케이스에 최소 1개 이상의 추가 케이스를 덧붙이고,
-② 순수 인라인 스타일 대신 클래스 기반 카드/배지 UI를 입히는** 두 가지 패턴이 반복적으로 적용되어 있었습니다.
-`composition/`·`component/`는 대부분 Prettier 포맷팅(줄바꿈) 차이뿐이라 별도 표기하지 않았습니다.
-
-| 섹션 | 파일                   | 원본 대비 추가한 것                                                                                                                    |
-| ---- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | `SampleOne.vue`        | 객체(`visitor`)의 프로퍼티 변경도 반응형으로 감지되는 케이스 추가                                                                      |
-| 2    | `VueHtml.vue`          | 태그 구조(`<ul><li>`)가 통째로 렌더링되는 `v-html` 리스트 케이스 추가                                                                  |
-| 2    | `VueHtmlXss.vue`       | 위험 구역임을 시각적으로 강조하는 경고 라벨/스타일 추가                                                                                |
-| 2    | `VueText.vue`          | `content.length`(파생값) 표시 추가                                                                                                     |
-| 2    | `VueBind.vue`          | 여러 속성을 객체로 묶어 한 번에 바인딩하는 `v-bind="linkAttrs"` 케이스 추가                                                            |
-| 2    | `VueBindClass.vue`     | `isRounded` 토글로 배열+객체 혼합 클래스 바인딩 케이스 추가                                                                            |
-| 2    | `VueBindStyle.vue`     | `temperature` 값에 따라 색상이 계산되는 조건부 스타일 케이스 추가                                                                      |
-| 2    | `VueBindShorthand.vue` | `:title` 축약 문법 케이스 추가                                                                                                         |
-| 2    | `VueIf.vue`            | `<template v-if>`로 여러 요소를 묶어 조건부 렌더링하는 케이스 추가                                                                     |
-| 2    | `VueShow.vue`          | 별도 상태(`isPanelOpen`)로 독립 동작하는 `v-show` 패널 추가                                                                            |
-| 2    | `VueFor.vue`           | 리스트를 카드/칩 스타일로 렌더링                                                                                                       |
-| 2    | `VuePre.vue`           | 블록 전체가 `v-pre`로 그대로 출력되는 케이스 추가                                                                                      |
-| 2    | `VueCloak.vue`         | 중첩된 영역이 각자 독립적으로 가려지는 케이스 추가                                                                                     |
-| 2    | `VueOnce.vue`          | 블록 전체에 `v-once`를 적용하는 케이스 추가                                                                                            |
-| 2    | `VueMemo.vue`          | 서로 다른 기준(`name`/`age`)으로 캐싱되는 `v-memo` 비교 케이스 추가                                                                    |
-| 3    | `EventBasic.vue`       | 인라인 다중 statement(`logCount++; console.log(...)`) 케이스 추가                                                                      |
-| 3    | `EventObject.vue`      | 키보드 이벤트(`$event.key`, `keyCode`) 활용 케이스 추가                                                                                |
-| 3    | `EventModifier.vue`    | `.once` 수식어로 최초 클릭만 반응하는 카운트 케이스 추가                                                                               |
-| 4    | `ModelBasic.vue`       | 축약 문법 vs 내부 동작 원리를 나란히 비교하는 카드 레이아웃 추가                                                                       |
-| 4    | `ModelForm.vue`        | 다중 선택(`selectedSkills` 배열)을 다루는 `<select multiple>` 케이스 추가                                                              |
-| 4    | `ModelModifier.vue`    | `nickname` 필드 추가, 수식어별 배지(`.lazy`/`.number`/`.trim`) UI                                                                      |
-| 5    | `StyleScoped.vue`      | `v-bind()`로 스크립트 값(`accentColor`)을 scoped style에 실시간으로 흘려보내는 케이스 추가                                             |
-| 12   | `AxiosWeather.vue`     | API 키를 하드코딩(`'8964edc6...'`) 대신 `import.meta.env.VITE_WEATHER_API_KEY`로 교체, 위경도를 개인 위치 좌표로 변경                  |
-| 14   | `EcmaScript.vue`       | `catch (error)`에서 비워두던 예외 처리를 `console.error(error)`로 실제 로깅 (ESLint `no-unused-vars` 해결, 위 Exercise 섹션과 동일 건) |
+| 파일                   | 원본 대비 추가한 것                                                                                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `SampleOne.vue`        | 객체(`visitor`)의 프로퍼티 변경도 반응형으로 감지되는 케이스 추가                                                                      |
+| `VueHtml.vue`          | 태그 구조(`<ul><li>`)가 통째로 렌더링되는 `v-html` 리스트 케이스 추가                                                                  |
+| `VueHtmlXss.vue`       | 위험 구역임을 시각적으로 강조하는 경고 라벨/스타일 추가                                                                                |
+| `VueText.vue`          | `content.length`(파생값) 표시 추가                                                                                                     |
+| `VueBind.vue`          | 여러 속성을 객체로 묶어 한 번에 바인딩하는 `v-bind="linkAttrs"` 케이스 추가                                                            |
+| `VueBindClass.vue`     | `isRounded` 토글로 배열+객체 혼합 클래스 바인딩 케이스 추가                                                                            |
+| `VueBindStyle.vue`     | `temperature` 값에 따라 색상이 계산되는 조건부 스타일 케이스 추가                                                                      |
+| `VueBindShorthand.vue` | `:title` 축약 문법 케이스 추가                                                                                                         |
+| `VueIf.vue`            | `<template v-if>`로 여러 요소를 묶어 조건부 렌더링하는 케이스 추가                                                                     |
+| `VueShow.vue`          | 별도 상태(`isPanelOpen`)로 독립 동작하는 `v-show` 패널 추가                                                                            |
+| `VueFor.vue`           | 리스트를 카드/칩 스타일로 렌더링                                                                                                       |
+| `VuePre.vue`           | 블록 전체가 `v-pre`로 그대로 출력되는 케이스 추가                                                                                      |
+| `VueCloak.vue`         | 중첩된 영역이 각자 독립적으로 가려지는 케이스 추가                                                                                     |
+| `VueOnce.vue`          | 블록 전체에 `v-once`를 적용하는 케이스 추가                                                                                            |
+| `VueMemo.vue`          | 서로 다른 기준(`name`/`age`)으로 캐싱되는 `v-memo` 비교 케이스 추가                                                                    |
+| `EventBasic.vue`       | 인라인 다중 statement(`logCount++; console.log(...)`) 케이스 추가                                                                      |
+| `EventObject.vue`      | 키보드 이벤트(`$event.key`, `keyCode`) 활용 케이스 추가                                                                                |
+| `EventModifier.vue`    | `.once` 수식어로 최초 클릭만 반응하는 카운트 케이스 추가                                                                               |
+| `ModelBasic.vue`       | 축약 문법 vs 내부 동작 원리를 나란히 비교하는 카드 레이아웃 추가                                                                       |
+| `ModelForm.vue`        | 다중 선택(`selectedSkills` 배열)을 다루는 `<select multiple>` 케이스 추가                                                              |
+| `ModelModifier.vue`    | `nickname` 필드 추가, 수식어별 배지(`.lazy`/`.number`/`.trim`) UI                                                                      |
+| `StyleScoped.vue`      | `v-bind()`로 스크립트 값(`accentColor`)을 scoped style에 실시간으로 흘려보내는 케이스 추가                                             |
+| `AxiosWeather.vue`     | API 키를 하드코딩(`'8964edc6...'`) 대신 `import.meta.env.VITE_WEATHER_API_KEY`로 교체, 위경도를 개인 위치 좌표로 변경                  |
+| `EcmaScript.vue`       | `catch (error)`에서 비워두던 예외 처리를 `console.error(error)`로 실제 로깅 (ESLint `no-unused-vars` 해결, 위 Exercise 섹션과 동일 건) |
 
 ---
 
@@ -140,7 +133,7 @@ Vue Router, Pinia, Axios(외부 API 연동)까지 4일간 단계적으로 확장
 - `try/catch/finally`로 통신 실패 처리와 `isLoading` 상태 관리 (finally에서 로딩 상태 해제 보장)
 - API 응답 구조(`response.data.main.temp`, `response.data.weather[0].description`)를 기존 카드 컴포넌트 규격에 맞게 매핑
 
-#### 추가 확장 — 요구사항 ②③ (OpenWeatherMap API 추가 · 기타 외부 API)
+#### 추가 확장 — OpenWeatherMap API 추가 · 기타 외부 API
 
 - **OpenWeatherMap `/forecast`**: `WeatherDetailView.vue`에 3시간 단위 예보 5건 추가 (현재 날씨와 `Promise.all`로 동시 요청)
 - **dummyjson.com 랜덤 명언 API**: `components/exercise/RandomQuote.vue` 신규 작성, 날씨와 무관한 외부 API 연동 사례로 대시보드에 카드 추가
@@ -149,7 +142,7 @@ Vue Router, Pinia, Axios(외부 API 연동)까지 4일간 단계적으로 확장
 
 - `package.json`에 있던 `element-plus`를 실제 대시보드에 적용
 - `el-card`, `el-input`, `el-button`, `el-tag`, `el-radio-group`, `el-descriptions`, `el-progress`, `el-result`, `el-skeleton`, `el-empty`, `ElMessageBox` 등으로 기존 커스텀 마크업을 컴포넌트 기반으로 교체
-- 단, 과제4 요구사항이 명시한 `RouterLink` 사용은 리터럴하게 유지 (내비게이션은 `el-menu` 대신 `<RouterLink>` + Element Plus 스타일 조합)
+- 단, 과제4 요구사항이 명시한 `RouterLink` 사용은 유지 (내비게이션은 `el-menu` 대신 `<RouterLink>` + Element Plus 스타일 조합)
 
 #### 빌드 & 배포
 
@@ -205,8 +198,6 @@ Vue Router, Pinia, Axios(외부 API 연동)까지 4일간 단계적으로 확장
 - `src/components/practices/basic/SampleTwo.vue` — `no-unused-vars`: 쓰지 않는 `import { ref } from 'vue'` 제거
 - `src/views/WeatherCompareView.vue` — `no-unused-vars`: 쓰지 않는 `computed` import 제거 (단위 변환을 computed 대신 일반 함수로 구현하면서 남은 잔재)
 - `src/components/practices/library/EcmaScript.vue` — `no-unused-vars`: `catch (error)`에서 안 쓰던 `error`를 `console.error(error)`로 실제 사용
-
-`npm run format`(Prettier)은 여러 파일의 들여쓰기·줄바꿈·따옴표를 자동 정렬했으며(내용 변경 없음), `oxlint`는 처음부터 경고·에러 0건이었습니다.
 
 ### 환경 변수
 
